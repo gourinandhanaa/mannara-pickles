@@ -4,8 +4,8 @@ import { useActiveSection } from '../hooks/useActiveSection'
 
 const links = [
   { id: 'home', label: 'Home' },
-  { id: 'story', label: 'Our Story' },
   { id: 'products', label: 'Products' },
+  { id: 'story', label: 'Our Story' },
   { id: 'contact', label: 'Contact' },
 ] as const
 

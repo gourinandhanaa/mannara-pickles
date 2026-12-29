@@ -3,6 +3,7 @@ import { PinIcon } from '../components/Icons'
 import { Reveal } from '../components/Reveal'
 import { SectionHeading } from '../components/SectionHeading'
 import { SocialLinks } from '../components/SocialLinks'
+import { site } from '../config/site'
 import { fullLocation } from '../lib/links'
 
 export function Contact() {
@@ -18,6 +19,7 @@ export function Contact() {
               <p className="mx-auto mt-6 max-w-lg leading-relaxed text-cream/85">
                 Send us a message to ask about availability, pricing and delivery to your town.
               </p>
+              {site.shippingNote && <p className="mt-3 text-sm text-cream/85">{site.shippingNote}</p>}
               <WhatsAppButton variant="mustard" className="mt-9" />
               <p className="mt-10 flex items-center justify-center gap-2 text-sm">
                 <PinIcon className="size-5 shrink-0 text-mustard" /> {fullLocation}

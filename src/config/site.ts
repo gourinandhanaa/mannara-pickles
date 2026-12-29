@@ -7,6 +7,8 @@ export interface ProductDetail {
   label: string
   /** Leave '' until confirmed. */
   value: string
+  /** Adds a "contact us on WhatsApp" link below the value. */
+  askMore?: boolean
 }
 
 export interface Product {
@@ -55,7 +57,7 @@ export const site = {
 
   social: {
     /** Full profile URL. */
-    instagram: '',
+    instagram: 'https://www.instagram.com/mannara_pickles',
   },
 
   /** Swap these for your own photographs (put files in public/images). */
@@ -80,10 +82,11 @@ export const site = {
       image: '/images/kadumanga.svg',
       imageAlt: 'Illustration of a jar of Kadumanga raw mango pickle',
       details: [
-        { label: 'Net weight', value: '' },
-        { label: 'Price', value: '' },
-        { label: 'Ingredients', value: '' },
-        { label: 'Shelf life', value: '' },
+        { label: '250 g packet', value: '₹199' },
+        { label: '500 g jar', value: '₹339' },
+        { label: '1 kg jar', value: '₹599' },
+        { label: 'Ingredients', value: 'Small tender mango, chilli, mustard, fenugreek and salt. No added water.' },
+        { label: 'Shelf life', value: '3 months from packing. Refrigerate once opened.', askMore: true },
       ],
     },
   ] satisfies Product[],

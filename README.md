@@ -18,9 +18,9 @@ Everything lives in [`src/config/site.ts`](src/config/site.ts).
 Before going live:
 
 - [x] `contact.whatsappNumber` — country code and number, digits only
-- [ ] `social.instagram` — profile URL
+- [x] `social.instagram` — profile URL
 - [ ] `url` — live domain (enables canonical and share-image tags)
-- [ ] Product weight, price, ingredients and shelf life
+- [ ] Check product details (sizes, prices, ingredients and shelf life are in)
 - [ ] Real photographs (below)
 - [ ] Check the story text in `src/sections/Story.tsx`
 

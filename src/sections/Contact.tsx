@@ -20,13 +20,13 @@ export function Contact() {
                 Looking for homemade pickles in Tamil Nadu or Kerala? Send us a message to ask about availability and delivery to your town.
               </p>
               {site.shippingNote && <p className="mt-3 text-sm text-cream/85">{site.shippingNote}</p>}
-              <WhatsAppButton variant="mustard" className="mt-9" />
+              <div className="mt-9 flex items-center justify-center gap-2 sm:gap-3">
+                <WhatsAppButton variant="mustard" className="whitespace-nowrap max-sm:px-4" />
+                <SocialLinks whatsapp={false} />
+              </div>
               <p className="mt-10 flex items-center justify-center gap-2 text-sm">
                 <PinIcon className="size-5 shrink-0 text-mustard" /> {fullLocation}
               </p>
-              <div className="mt-6 flex justify-center">
-                <SocialLinks whatsapp={false} />
-              </div>
             </div>
           </div>
         </Reveal>

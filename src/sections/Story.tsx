@@ -3,9 +3,9 @@ import { SectionHeading } from '../components/SectionHeading'
 import { site } from '../config/site'
 
 const pillars = [
-  { title: 'Traditional recipes', text: 'The way South Indian kitchens have long made them.' },
-  { title: 'Authentic flavours', text: 'Familiar tastes that belong next to an everyday meal.' },
-  { title: 'Homemade preparation', text: 'Made as food for family is made, with time and care.' },
+  { title: 'Traditional recipes', text: 'The South Indian way.' },
+  { title: 'Authentic flavours', text: 'Familiar, everyday taste.' },
+  { title: 'Homemade preparation', text: 'Made with time and care.' },
 ]
 
 export function Story() {
@@ -35,11 +35,11 @@ export function Story() {
             </p>
             <p>We begin with traditional recipes and prepare our {site.location.town} homemade pickles with care, keeping the flavours honest.</p>
           </div>
-          <dl className="mt-10 grid gap-6 border-t border-cream/15 pt-8 sm:grid-cols-3">
+          <dl className="mt-10 grid gap-6 border-t border-cream/15 pt-8">
             {pillars.map(({ title, text }) => (
-              <div key={title}>
+              <div key={title} className="sm:flex sm:items-baseline sm:justify-between sm:gap-6">
                 <dt className="font-display text-lg text-mustard">{title}</dt>
-                <dd className="mt-2 text-sm leading-relaxed text-cream/70">{text}</dd>
+                <dd className="mt-1 text-sm sm:mt-0 leading-relaxed text-cream/70">{text}</dd>
               </div>
             ))}
           </dl>

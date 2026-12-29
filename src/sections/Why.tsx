@@ -4,10 +4,10 @@ import { SectionHeading } from '../components/SectionHeading'
 import { site } from '../config/site'
 
 const reasons = [
-  { icon: JarIcon, title: 'Traditional flavours', text: 'Tastes you recognise from family meals.' },
-  { icon: HomeIcon, title: 'Homemade preparation', text: 'Prepared the homemade way, not mass-market style.' },
-  { icon: LeafIcon, title: 'South Indian at heart', text: 'Inspired by the food traditions of South India.' },
-  { icon: HillsIcon, title: `Made in ${site.location.town}`, text: `From our home in ${site.location.town}, ${site.location.district}.` },
+  { icon: JarIcon, title: 'Traditional flavours', text: 'Tastes of family meals.' },
+  { icon: HomeIcon, title: 'Homemade care', text: 'Made the homemade way.' },
+  { icon: LeafIcon, title: 'South Indian at heart', text: 'Rooted in food tradition.' },
+  { icon: HillsIcon, title: `Made in ${site.location.town}`, text: 'From the Nilgiri hills.' },
 ]
 
 export function Why() {
@@ -21,11 +21,11 @@ export function Why() {
           {reasons.map(({ icon: Icon, title, text }, index) => (
             <li key={title}>
               <Reveal delay={index * 90} className="h-full">
-                <div className="group h-full rounded-t-[6rem] rounded-b-3xl bg-cream px-6 pt-12 pb-9 text-center ring-1 ring-forest/10 transition duration-300 hover:-translate-y-1.5 hover:shadow-xl motion-reduce:hover:translate-y-0">
+                <div className="group h-full rounded-t-[6rem] rounded-b-3xl bg-cream px-3 pt-12 pb-9 text-center ring-1 ring-forest/10 transition duration-300 hover:-translate-y-1.5 hover:shadow-xl motion-reduce:hover:translate-y-0">
                   <span className="mx-auto grid size-16 place-items-center rounded-full bg-mustard/20 text-terracotta transition duration-300 group-hover:bg-forest group-hover:text-mustard">
                     <Icon className="size-8" />
                   </span>
-                  <h3 className="mt-6 font-display text-xl text-forest">{title}</h3>
+                  <h3 className="mt-6 font-display text-lg whitespace-nowrap text-forest">{title}</h3>
                   <p className="mt-3 text-sm leading-relaxed text-ink/70">{text}</p>
                 </div>
               </Reveal>

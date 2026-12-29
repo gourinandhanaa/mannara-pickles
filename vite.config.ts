@@ -35,7 +35,7 @@ function seo(): Plugin {
       // Only facts from the config: no ratings, reviews or availability.
       ...site.products.map((product) => ({
         '@type': 'Product',
-        name: product.name,
+        name: `${product.name} Pickle`,
         description: product.description,
         brand: { '@type': 'Brand', name: site.shortName },
         ...(live && { image: absolute(product.searchImage) }),

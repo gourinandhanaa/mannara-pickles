@@ -10,14 +10,17 @@ export function SocialLinks({ whatsapp = true }: { whatsapp?: boolean }) {
   return (
     <ul className="flex flex-wrap gap-3 text-cream">
       <li>
-        {site.social.instagram ? (
-          <a className={link} href={site.social.instagram} target="_blank" rel="noopener noreferrer">
-            <InstagramIcon className="size-4" /> Instagram
+        {site.social.instagram && (
+          <a
+            className="grid size-11 place-items-center rounded-full border border-cream/20 transition duration-300 hover:-translate-y-0.5 hover:border-mustard hover:text-mustard"
+            href={site.social.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="MANNARA on Instagram"
+            title="Instagram"
+          >
+            <InstagramIcon className="size-5" />
           </a>
-        ) : (
-          <span className={`${item} text-cream/60`}>
-            <InstagramIcon className="size-4" /> Instagram (coming soon)
-          </span>
         )}
       </li>
       {whatsapp && (

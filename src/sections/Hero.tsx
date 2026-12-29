@@ -1,7 +1,6 @@
 import { ButtonLink, WhatsAppButton } from '../components/Button'
 import { PinIcon } from '../components/Icons'
 import { site } from '../config/site'
-import { fullLocation } from '../lib/links'
 
 export function Hero() {
   return (
@@ -36,9 +35,6 @@ export function Hero() {
             fetchPriority="high"
             className="relative aspect-[5/6] w-full rounded-[50%_50%_2rem_2rem/41.67%_41.67%_2rem_2rem] object-cover"
           />
-          <figcaption className="absolute -bottom-5 left-1/2 -translate-x-1/2 rounded-full bg-forest px-6 py-3 text-xs font-medium tracking-wide whitespace-nowrap text-cream shadow-xl">
-            <span className="sr-only">{fullLocation}. </span>Our first jar: <span className="text-mustard">Kadumanga</span>
-          </figcaption>
         </figure>
       </div>
     </section>

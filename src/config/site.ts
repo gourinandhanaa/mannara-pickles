@@ -7,8 +7,6 @@ export interface ProductDetail {
   label: string
   /** Leave '' until confirmed. */
   value: string
-  /** Adds a "contact us on WhatsApp" link below the value. */
-  askMore?: boolean
 }
 
 export interface Product {
@@ -83,7 +81,7 @@ export const site = {
   products: [
     {
       id: 'kadumanga',
-      name: 'Kadumanga Pickle',
+      name: 'Kadumanga',
       localName: 'Traditional mango pickle',
       description:
         'A homemade mango pickle made with small tender mangoes. A South Indian favourite: bright, bold and ready to sit beside a warm plate of rice or a bowl of curd rice.',
@@ -91,13 +89,13 @@ export const site = {
       imageAlt: 'Illustration of a jar of Kadumanga pickle, a traditional South Indian tender mango pickle by MANNARA',
       searchImage: '/images/kadumanga.jpg',
       sizes: [
-        { label: '250 g packet', price: 199 },
-        { label: '500 g jar', price: 339 },
-        { label: '1 kg jar', price: 599 },
+        { label: '250 g', price: 199 },
+        { label: '500 g', price: 339 },
+        { label: '1 kg', price: 599 },
       ],
       details: [
         { label: 'Ingredients', value: 'Small tender mango, chilli, mustard, fenugreek and salt. No added water.' },
-        { label: 'Shelf life', value: '3 months from packing. Refrigerate once opened.', askMore: true },
+        { label: 'Shelf life', value: '3 months from packing. Refrigeration suggested after opening.' },
       ],
     },
   ] satisfies Product[],

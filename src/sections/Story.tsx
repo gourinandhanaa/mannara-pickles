@@ -26,14 +26,14 @@ export function Story() {
           <SectionHeading light eyebrow="Our Story" title="From a home in the hills to your table." />
           <div className="mt-8 space-y-5 leading-relaxed text-cream/80">
             <p>
-              MANNARA is a small homemade pickle brand from {site.location.town}, tucked into the {site.location.district} in{' '}
+              MANNARA is a small brand making homemade pickles in {site.location.town}, tucked into the {site.location.district} in{' '}
               {site.location.state}, where the hills are green and mealtimes are unhurried.
             </p>
             <p>
               For many of us, home has a taste: a spoon of pickle on the side of the plate, a jar that is opened a little too
               often, someone at the table asking for just a bit more. That is the feeling we want to put into every jar.
             </p>
-            <p>We begin with traditional recipes and prepare our pickles the homemade way, keeping the flavours honest.</p>
+            <p>We begin with traditional recipes and prepare our {site.location.town} homemade pickles with care, keeping the flavours honest.</p>
           </div>
           <dl className="mt-10 grid gap-6 border-t border-cream/15 pt-8 sm:grid-cols-3">
             {pillars.map(({ title, text }) => (

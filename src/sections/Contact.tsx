@@ -17,7 +17,7 @@ export function Contact() {
             <div className="relative">
               <SectionHeading light centered eyebrow="Contact" title="Bring a little home to your table." />
               <p className="mx-auto mt-6 max-w-lg leading-relaxed text-cream/85">
-                Send us a message to ask about availability, pricing and delivery to your town.
+                Looking for homemade pickles in Tamil Nadu or Kerala? Send us a message to ask about availability and delivery to your town.
               </p>
               {site.shippingNote && <p className="mt-3 text-sm text-cream/85">{site.shippingNote}</p>}
               <WhatsAppButton variant="mustard" className="mt-9" />

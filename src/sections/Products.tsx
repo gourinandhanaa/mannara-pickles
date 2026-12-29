@@ -9,6 +9,9 @@ export function Products() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
           <SectionHeading centered eyebrow="Our Products" title="The first jar from our kitchen." />
+          <p className="mx-auto mt-5 max-w-xl text-center leading-relaxed text-ink/75">
+            South Indian homemade pickles, starting with our Kadumanga pickle.
+          </p>
         </Reveal>
         <div className="mt-14 space-y-10">
           {site.products.map((product) => (

@@ -18,7 +18,11 @@ export interface Product {
   description: string
   image: string
   imageAlt: string
+  /** Prices in rupees. Shown on the card and sent to Google, so keep them current. */
+  sizes: { label: string; price: number }[]
   details: ProductDetail[]
+  /** JPG or PNG used by search engines (they need a fixed, non-animated picture). */
+  searchImage: string
 }
 
 export const site = {
@@ -26,15 +30,19 @@ export const site = {
   shortName: 'MANNARA',
   tagline: 'Rooted in tradition. Made with love.',
 
-  /** Your live domain, e.g. 'https://www.example.com'. Enables canonical and share-image tags. */
-  url: '',
+  /**
+   * Production domain, no trailing slash. Replace the placeholder once you buy one.
+   * While it ends in '.example', canonical, share-image and sitemap links are held back.
+   */
+  url: 'https://www.your-domain.example',
 
   seo: {
-    title: 'MANNARA Pickles | Homemade South Indian Pickles from Gudalur, Nilgiris',
+    title: 'MANNARA Pickles | Homemade South Indian Mango Pickles from Gudalur',
     description:
-      'MANNARA is a small homemade pickle brand from Gudalur in the Nilgiris. Discover our traditional Kadumanga (raw mango) pickle and enquire on WhatsApp.',
+      'Discover traditional homemade South Indian pickles from MANNARA, crafted with love in Gudalur, Nilgiris, Tamil Nadu.',
     /** Used for link previews. Replace with a 1200×630 JPG or PNG (SVG is not shown by most apps). */
     shareImage: '/images/share.jpg',
+    shareImageAlt: 'MANNARA Pickles: a jar of homemade Kadumanga mango pickle from Gudalur',
   },
 
   location: {
@@ -64,11 +72,11 @@ export const site = {
   images: {
     hero: {
       src: '/images/hero.svg',
-      alt: 'Illustration of a jar of Kadumanga mango pickle with raw mangoes, set against the hills',
+      alt: 'Illustration of a jar of MANNARA homemade Kadumanga mango pickle with tender mangoes, in front of the Gudalur hills',
     },
     story: {
       src: '/images/story.svg',
-      alt: 'Illustration of the misty green hills of Gudalur at sunrise',
+      alt: 'Illustration of a home among the misty green hills of Gudalur, Nilgiris, at sunrise',
     },
   },
 
@@ -76,15 +84,18 @@ export const site = {
     {
       id: 'kadumanga',
       name: 'Kadumanga Pickle',
-      localName: 'Raw mango pickle',
+      localName: 'Traditional mango pickle',
       description:
-        'A South Indian favourite made with raw mango: bright, bold and ready to sit beside a warm plate of rice or a bowl of curd rice.',
+        'A homemade mango pickle made with small tender mangoes. A South Indian favourite: bright, bold and ready to sit beside a warm plate of rice or a bowl of curd rice.',
       image: '/images/kadumanga.svg',
-      imageAlt: 'Illustration of a jar of Kadumanga raw mango pickle',
+      imageAlt: 'Illustration of a jar of Kadumanga pickle, a traditional South Indian tender mango pickle by MANNARA',
+      searchImage: '/images/kadumanga.jpg',
+      sizes: [
+        { label: '250 g packet', price: 199 },
+        { label: '500 g jar', price: 339 },
+        { label: '1 kg jar', price: 599 },
+      ],
       details: [
-        { label: '250 g packet', value: '₹199' },
-        { label: '500 g jar', value: '₹339' },
-        { label: '1 kg jar', value: '₹599' },
         { label: 'Ingredients', value: 'Small tender mango, chilli, mustard, fenugreek and salt. No added water.' },
         { label: 'Shelf life', value: '3 months from packing. Refrigerate once opened.', askMore: true },
       ],

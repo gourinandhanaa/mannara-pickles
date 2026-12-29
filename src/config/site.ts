@@ -44,11 +44,14 @@ export const site = {
 
   contact: {
     /** Country code + number, digits only. Example format: '91XXXXXXXXXX'. */
-    whatsappNumber: '',
+    whatsappNumber: '919585015411',
     generalMessage: 'Hello MANNARA! I would like to know more about your pickles.',
     productMessage: (productName: string) =>
       `Hello MANNARA! I would like to enquire about your ${productName}. Could you share the price and availability?`,
   },
+
+  /** Shown under each product and in the contact section. Set to '' to hide. */
+  shippingNote: 'Shipping charges are extra and depend on your location.',
 
   social: {
     /** Full profile URL. */

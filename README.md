@@ -17,7 +17,7 @@ Everything lives in [`src/config/site.ts`](src/config/site.ts).
 
 Before going live:
 
-- [ ] `contact.whatsappNumber` — country code and number, digits only
+- [x] `contact.whatsappNumber` — country code and number, digits only
 - [ ] `social.instagram` — profile URL
 - [ ] `url` — live domain (enables canonical and share-image tags)
 - [ ] Product weight, price, ingredients and shelf life
